@@ -1,0 +1,12 @@
+{
+  "name": "realtycrm-sql",
+  "version": "1.0.0",
+  "description": "Учебная CRM-система риэлтерского агентства с базой данных SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1"
+  }
+}
